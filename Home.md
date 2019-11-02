@@ -1,5 +1,11 @@
 # Notes
 
+## SYCL
+
+
+
+## CUDA
+
 CUDA 9.0 configuration on Klondike:
 ```sh
 cmake .. -DCMAKE_INSTALL_PREFIX=/opt/raja/cuda-gcc \
