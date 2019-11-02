@@ -2,7 +2,11 @@
 
 ## SYCL
 
-
+```sh
+cmake .. -DENABLE_OPENMP=No -DENABLE_SYCL=Yes \
+         -DCMAKE_CXX_COMPILER=clang++ -DCMAKE_C_COMPILER=clang \
+         -DCMAKE_CXX_FLAGS="-fsycl -fsycl-unnamed-lambda"
+```
 
 ## CUDA
 
