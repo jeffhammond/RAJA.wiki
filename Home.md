@@ -8,6 +8,19 @@ cmake .. -DENABLE_OPENMP=No -DENABLE_SYCL=Yes \
          -DCMAKE_CXX_FLAGS="-fsycl -fsycl-unnamed-lambda"
 ```
 
+## OpenMP target
+
+IBM XLC GPU compiler
+
+```sh
+cmake  ..  -DCMAKE_BUILD_TYPE=Release \
+           -DCMAKE_CXX_COMPILER=xlc++_r \
+           -DOpenMP_CXX_FLAGS="-qoffload;-qsmp=omp;-qnoeh;-qalias=noansi" \
+           -DENABLE_OPENMP=On   -DENABLE_TARGET_OPENMP=On \
+           -DCMAKE_INSTALL_PREFIX=$HOME/RAJA/install-xl-openmp-target \
+           -C ../host-configs/lc-builds/blueos/xl_2019_X.cmake
+```
+
 ## CUDA
 
 CUDA 9.0 configuration on Klondike:
